@@ -1,1 +1,1 @@
-# CodeAlpha_Basic-Calculater
+# CodeAlpha_Basic-Calculator
